@@ -1,0 +1,150 @@
+
+<h2 class="sr-only">Charts ຍອດຂາຍໂປຣໂມຊັນ ເຄັກກ້ວຍເມືອງລາວ ₭50,000 ລົດເຫຼືອ ₭45,000 ວັນທີ 1–11 ພ.ພ. 2026</h2>
+
+<style>
+.mc{background:var(--color-background-secondary);border-radius:8px;padding:.85rem 1rem;}
+.ml{font-size:11px;color:var(--color-text-secondary);margin-bottom:3px;}
+.mv{font-size:20px;font-weight:500;color:var(--color-text-primary);}
+.ms{font-size:11px;color:var(--color-text-secondary);margin-top:2px;}
+.sec{font-size:13px;font-weight:500;color:var(--color-text-secondary);margin:1.4rem 0 5px;}
+.leg{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:8px;font-size:12px;color:var(--color-text-secondary);}
+.lsq{width:10px;height:10px;border-radius:2px;display:inline-block;}
+.promo-badge{display:inline-flex;align-items:center;gap:6px;background:#EEEDFE;color:#3C3489;font-size:12px;font-weight:500;padding:5px 14px;border-radius:20px;margin-bottom:1rem;}
+</style>
+
+<div class="promo-badge">
+  <i class="ti ti-tag" style="font-size:14px;" aria-hidden="true"></i>
+  ໂປຣໂມຊັນ: ເຄັກກ້ວຍເມືອງລາວ ₭50,000 → ₭45,000 &nbsp;|&nbsp; ເປົ້າ 7 ກ້ອນ/ວັນ
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:1.2rem;">
+  <div class="mc"><div class="ml">ກ້ອນທີ່ຂາຍໄດ້ລວມ</div><div class="mv">31 ກ້ອນ</div><div class="ms">1–11 ພ.ພ. 2026</div></div>
+  <div class="mc"><div class="ml">ຍອດຂາຍລວມ</div><div class="mv">₭1,415,000</div><div class="ms">ລາຄາໂປຣ ₭45,000/ກ້ອນ</div></div>
+  <div class="mc"><div class="ml">ກຳໄລລວມ</div><div class="mv">₭608,260</div><div class="ms">ອັດຕາ 43.0%</div></div>
+  <div class="mc"><div class="ml">ສ່ວນຫຼຸດລວມ</div><div class="mv" style="color:#A32D2D;">₭155,000</div><div class="ms">31 × ₭5,000</div></div>
+</div>
+
+<div class="sec">ຍອດຂາຍ vs ກຳໄລ ແຕ່ລະວັນ (₭) — ພ້ອມຍອດຖ້າຂາຍ ₭50,000</div>
+<div class="leg">
+  <span style="display:flex;align-items:center;gap:4px;"><span class="lsq" style="background:#534AB7;"></span>ຍອດຂາຍ (₎45,000)</span>
+  <span style="display:flex;align-items:center;gap:4px;"><span class="lsq" style="background:#1D9E75;"></span>ກຳໄລ</span>
+  <span style="display:flex;align-items:center;gap:4px;"><span class="lsq" style="background:rgba(239,159,39,0.4);border:1.5px solid #EF9F27;"></span>ຍອດ ຖ້າ ₎50,000</span>
+</div>
+<div style="position:relative;width:100%;height:260px;">
+  <canvas id="c1" role="img" aria-label="Bar chart daily sales and profit vs original price 50000">Sales per day shown with profit and original price comparison.</canvas>
+</div>
+
+<div class="sec">ຈຳນວນກ້ອນທີ່ຂາຍໄດ້ ແຕ່ລະວັນ vs ເປົ້າໝາຍ 7 ກ້ອນ/ວັນ</div>
+<div class="leg">
+  <span style="display:flex;align-items:center;gap:4px;"><span class="lsq" style="background:#534AB7;"></span>ຂາຍໄດ້ ≥ 7 ກ້ອນ</span>
+  <span style="display:flex;align-items:center;gap:4px;"><span class="lsq" style="background:#E24B4A;"></span>ຂາຍໄດ້ < 7 ກ້ອນ</span>
+  <span style="display:flex;align-items:center;gap:4px;"><span style="width:16px;height:2px;background:#E24B4A;display:inline-block;border-radius:1px;"></span><span style="width:4px;"></span><span style="width:6px;height:2px;background:#E24B4A;display:inline-block;border-radius:1px;"></span>&nbsp;ເປົ້າໝາຍ 7 ກ້ອນ</span>
+</div>
+<div style="position:relative;width:100%;height:240px;">
+  <canvas id="c2" role="img" aria-label="Bar chart daily units sold vs target of 7 units">Units per day vs target 7.</canvas>
+</div>
+
+<div class="sec">% ສຳເລັດເປົ້າໝາຍ ແຕ່ລະວັນ (ເປົ້າ = 7 ກ້ອນ/ວັນ)</div>
+<div style="position:relative;width:100%;height:240px;">
+  <canvas id="c3" role="img" aria-label="Horizontal bar chart percentage of target achieved per day">Percentage of 7-unit target achieved each day.</canvas>
+</div>
+
+<div class="sec">ຍອດຂາຍສະສົມ ທຽບກັບ ເປົ້າໝາຍສະສົມ</div>
+<div class="leg">
+  <span style="display:flex;align-items:center;gap:4px;"><span class="lsq" style="background:#534AB7;"></span>ຍອດຂາຍສະສົມ (₎)</span>
+  <span style="display:flex;align-items:center;gap:4px;"><span style="width:16px;height:2px;background:#E24B4A;display:inline-block;border-radius:1px;"></span><span style="width:4px;"></span><span style="width:6px;height:2px;background:#E24B4A;display:inline-block;border-radius:1px;"></span>&nbsp;ເປົ້າໝາຍສະສົມ (7 ກ້ອນ × ₎45,000)</span>
+</div>
+<div style="position:relative;width:100%;height:240px;">
+  <canvas id="c4" role="img" aria-label="Line chart cumulative sales vs cumulative target">Cumulative actual vs target sales.</canvas>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+const isDark = matchMedia('(prefers-color-scheme: dark)').matches;
+const gc = isDark ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.06)';
+const tc = isDark ? '#9c9a92' : '#73726c';
+
+const labels  = ['1 ພ.ພ.','2 ພ.ພ.','3 ພ.ພ.','4 ພ.ພ.','5 ພ.ພ.','6 ພ.ພ.','7 ພ.ພ.','8 ພ.ພ.','9 ພ.ພ.','10 ພ.ພ.','11 ພ.ພ.'];
+const units   = [6, 0, 5, 0, 3, 3, 3, 0, 5, 5, 1];
+const sales   = [270000, 0, 230000, 0, 140000, 145000, 135000, 0, 225000, 225000, 45000];
+const profit  = [113857, 0, 99881, 0, 61928, 66928, 56928, 0, 94881, 94881, 18976];
+const origS   = units.map(u => u * 50000);
+const target  = 7;
+const targetSales = target * 45000;
+const fmtK = v => '₭' + Math.round(v).toLocaleString();
+
+new Chart(document.getElementById('c1'), {
+  type: 'bar',
+  data: { labels, datasets: [
+    { label: 'ຍອດຂາຍ ₎45,000', data: sales, backgroundColor: '#534AB7', borderRadius: 4 },
+    { label: 'ກຳໄລ', data: profit, backgroundColor: '#1D9E75', borderRadius: 4 },
+    { label: 'ຖ້າຂາຍ ₎50,000', data: origS, backgroundColor: 'rgba(239,159,39,0.35)', borderRadius: 4, borderWidth: 1.5, borderColor: '#EF9F27' }
+  ]},
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { display: false }, tooltip: { callbacks: { label: ctx => ' ' + ctx.dataset.label + ': ' + fmtK(ctx.raw) }}},
+    scales: {
+      x: { ticks: { color: tc, autoSkip: false, maxRotation: 45 }, grid: { color: gc }},
+      y: { ticks: { color: tc, callback: v => '₭' + (v/1000) + 'k' }, grid: { color: gc }}
+    }
+  }
+});
+
+const barColors = units.map(u => u >= target ? '#534AB7' : (u === 0 ? 'rgba(226,75,74,0.25)' : '#E24B4A'));
+new Chart(document.getElementById('c2'), {
+  type: 'bar',
+  data: { labels, datasets: [
+    { label: 'ຈຳນວນ', data: units, backgroundColor: barColors, borderRadius: 4 },
+    { type: 'line', label: 'ເປົ້າ 7 ກ້ອນ', data: Array(11).fill(target),
+      borderColor: '#E24B4A', borderWidth: 2, borderDash: [6, 4], pointRadius: 0, fill: false }
+  ]},
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { display: false }, tooltip: { callbacks: { label: ctx => ctx.datasetIndex === 0 ? ' ' + ctx.raw + ' ກ້ອນ' : ' ເປົ້າ: 7 ກ້ອນ' }}},
+    scales: {
+      x: { ticks: { color: tc, autoSkip: false, maxRotation: 45 }, grid: { color: gc }},
+      y: { ticks: { color: tc, stepSize: 1 }, grid: { color: gc }, min: 0, max: 9 }
+    }
+  }
+});
+
+const pct = units.map(u => Math.round(u / target * 100));
+new Chart(document.getElementById('c3'), {
+  type: 'bar',
+  data: { labels, datasets: [
+    { label: '% ສຳເລັດ', data: pct, backgroundColor: pct.map(p => p >= 100 ? '#1D9E75' : p >= 50 ? '#EF9F27' : '#E24B4A'), borderRadius: 4, indexAxis: 'y' },
+    { type: 'line', label: '100%', data: Array(11).fill(100),
+      borderColor: '#E24B4A', borderWidth: 2, borderDash: [6, 4], pointRadius: 0, fill: false, indexAxis: 'y' }
+  ]},
+  options: {
+    indexAxis: 'y', responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { display: false }, tooltip: { callbacks: { label: ctx => ' ' + ctx.raw + '% ຂອງເປົ້າ' }}},
+    scales: {
+      x: { ticks: { color: tc, callback: v => v + '%' }, grid: { color: gc }, min: 0, max: 115 },
+      y: { ticks: { color: tc }, grid: { color: gc }}
+    }
+  }
+});
+
+let cumSales = [], cumTarget = [];
+let runS = 0, runT = 0;
+for (let i = 0; i < 11; i++) {
+  runS += sales[i]; runT += targetSales;
+  cumSales.push(runS); cumTarget.push(runT);
+}
+new Chart(document.getElementById('c4'), {
+  type: 'line',
+  data: { labels, datasets: [
+    { label: 'ຍອດສະສົມ', data: cumSales, borderColor: '#534AB7', backgroundColor: 'rgba(83,74,183,0.1)', fill: true, tension: 0.3, pointRadius: 4, pointBackgroundColor: '#534AB7' },
+    { label: 'ເປົ້າສະສົມ', data: cumTarget, borderColor: '#E24B4A', borderWidth: 2, borderDash: [6, 4], pointRadius: 0, fill: false }
+  ]},
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { display: false }, tooltip: { callbacks: { label: ctx => ' ' + ctx.dataset.label + ': ' + fmtK(ctx.raw) }}},
+    scales: {
+      x: { ticks: { color: tc, autoSkip: false, maxRotation: 45 }, grid: { color: gc }},
+      y: { ticks: { color: tc, callback: v => '₭' + (v / 1000) + 'k' }, grid: { color: gc }, min: 0 }
+    }
+  }
+});
+</script>
